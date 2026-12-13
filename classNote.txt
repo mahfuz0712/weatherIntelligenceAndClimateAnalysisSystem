@@ -1,0 +1,12 @@
+Project Takss
+ER Diagram must be done
+DB Create, table , inserting demo values
+operations screenshots
+40 to 50 queries (different types from chapter 3 to 4 for one query)
+like miltiple queries on aggerate functions
+chap 3 to 4 and can take from w3 schools for query reshearch as well.
+
+
+single sql file
+
+and another sql file for only comments and queries
