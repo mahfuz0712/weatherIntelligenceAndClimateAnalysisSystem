@@ -134,7 +134,7 @@ SQL Server creates an index for each `PRIMARY KEY` and `UNIQUE` constraint autom
 
 | File | Shows | Notation |
 |------|-------|----------|
-| `diagrams/ER_Diagram.drawio` | all 10 entities, all attributes with PK/FK/UQ markers, 11 relationships with verb and 1:N cardinality, the M:N note | Crow's foot (`ERmandOne` at the parent end, `ERzeroToMany` at the child end) |
+| `diagrams/ER_Diagram.drawio` | Chen notation: 9 entities (2 weak), 10 relationships (1 M:N), 76 attribute ellipses with key, partial-key, derived and composite attributes, total participation and 1/N/M cardinality | Chen (rectangles, diamonds, ellipses) |
 | `diagrams/Database_Schema.drawio` | every table with all columns, SQL Server types, `IDENTITY`, `NULL`, PK/FK/UQ markers, composite `UNIQUE` footers, FK connectors | Same connector notation |
 | `diagrams/Database_Relationships.drawio` | key columns only (PK and FK) per table, 11 labelled FK connectors, relationship table with ON DELETE actions | Same connector notation |
 

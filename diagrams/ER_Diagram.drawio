@@ -1,713 +1,229 @@
-<mxfile host="65bd71144e">
-    <diagram id="er_diagram" name="ER Diagram">
-        <mxGraphModel dx="1496" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2130" pageHeight="1397" math="0" shadow="0">
-            <root>
-                <mxCell id="0"/>
-                <mxCell id="1" parent="0"/>
-                <mxCell id="title" parent="1" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;fontColor=#1F2937;" value="Entity–Relationship Diagram" vertex="1">
-                    <mxGeometry height="36" width="1100" x="50" y="20" as="geometry"/>
-                </mxCell>
-                <mxCell id="subtitle" parent="1" style="text;html=1;fontSize=13;align=left;verticalAlign=middle;fontColor=#546E7A;" value="Weather Intelligence &amp; Climate Analytics System  ·  WeatherIntelligenceDB  ·  10 entities, 11 relationships" vertex="1">
-                    <mxGeometry height="24" width="1500" x="50" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#1565C0;strokeColor=#1565C0;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="DataSources" vertex="1">
-                    <mxGeometry height="214" width="240" x="50" y="840" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r0_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r0_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="SourceID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r1_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#2E7D32;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="UQ" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r1_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="SourceName" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r2_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r2_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="SourceType" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r3_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r3_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="WebsiteUrl" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r4_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r4_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="ReliabilityRating" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r5_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r5_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="IsActive" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r6_k" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DataSources_r6_n" parent="ent_DataSources" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="CreatedAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#1565C0;strokeColor=#1565C0;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="Locations" vertex="1">
-                    <mxGeometry height="240" width="240" x="1270" y="449" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r0_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r0_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="LocationID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r1_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r1_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="City" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r2_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r2_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Region" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r3_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r3_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Country" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r4_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r4_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Latitude" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r5_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r5_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Longitude" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r6_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r6_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="ElevationM" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r7_k" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Locations_r7_n" parent="ent_Locations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="TimeZone" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#6A1B9A;strokeColor=#6A1B9A;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="Users" vertex="1">
-                    <mxGeometry height="240" width="240" x="1760" y="749" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r0_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r0_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="UserID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r1_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r1_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="FullName" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r2_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#2E7D32;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="UQ" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r2_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Email" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r3_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r3_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PasswordHash" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r4_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r4_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="UserRole" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r5_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r5_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PhoneNumber" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r6_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r6_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="IsActive" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r7_k" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_Users_r7_n" parent="ent_Users" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="CreatedAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#2E7D32;strokeColor=#2E7D32;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="WeatherStations" vertex="1">
-                    <mxGeometry height="240" width="240" x="690" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r0_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r0_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="StationID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r1_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r1_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;LocationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r2_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r2_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;SourceID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r3_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#2E7D32;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="UQ" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r3_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="StationCode" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r4_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r4_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="StationName" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r5_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r5_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="StationType" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r6_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r6_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="InstalledDate" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r7_k" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherStations_r7_n" parent="ent_WeatherStations" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="StationStatus" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#2E7D32;strokeColor=#2E7D32;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="WeatherMeasurements" vertex="1">
-                    <mxGeometry height="318" width="240" x="50" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r0_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r0_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="MeasurementID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r1_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r1_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;StationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r2_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r2_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MeasuredAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r3_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r3_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="TemperatureC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r4_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r4_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="HumidityPct" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r5_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r5_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PressureHPa" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r6_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r6_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="WindSpeedKmh" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r7_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r7_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="WindDirectionDeg" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r8_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r8_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="RainfallMm" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r9_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r9_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="VisibilityKm" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r10_k" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="292" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherMeasurements_r10_n" parent="ent_WeatherMeasurements" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="UVIndex" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="292" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#2E7D32;strokeColor=#2E7D32;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="DailyWeatherSummary" vertex="1">
-                    <mxGeometry height="292" width="240" x="50" y="488" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r0_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r0_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="SummaryID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r1_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r1_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;StationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r2_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r2_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="SummaryDate" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r3_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r3_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MinTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r4_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r4_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MaxTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r5_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r5_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r6_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r6_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="TotalRainfallMm" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r7_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r7_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgHumidityPct" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r8_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r8_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MaxWindSpeedKmh" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r9_k" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_DailyWeatherSummary_r9_n" parent="ent_DailyWeatherSummary" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MeasurementCount" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#E65100;strokeColor=#E65100;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="ClimateNormals" vertex="1">
-                    <mxGeometry height="318" width="240" x="690" y="410" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r0_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r0_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="NormalID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r1_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r1_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;LocationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r2_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r2_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;SourceID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r3_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r3_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MonthNumber" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r4_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r4_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PeriodStartYear" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r5_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r5_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PeriodEndYear" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r6_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r6_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r7_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r7_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgMaxTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r8_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r8_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgMinTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r9_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r9_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgRainfallMm" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r10_k" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="292" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_ClimateNormals_r10_n" parent="ent_ClimateNormals" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AvgHumidityPct" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="292" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#E65100;strokeColor=#E65100;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="WeatherForecasts" vertex="1">
-                    <mxGeometry height="292" width="240" x="690" y="788" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r0_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r0_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="ForecastID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r1_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r1_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;LocationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r2_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r2_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;SourceID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r3_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r3_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="IssuedAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r4_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r4_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="ForecastDate" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r5_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r5_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PredictedMinTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r6_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r6_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PredictedMaxTempC" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r7_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r7_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PrecipProbabilityPct" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r8_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r8_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="PredictedRainfallMm" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r9_k" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherForecasts_r9_n" parent="ent_WeatherForecasts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="WeatherCondition" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="266" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#6A1B9A;strokeColor=#6A1B9A;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="WeatherAlerts" vertex="1">
-                    <mxGeometry height="266" width="240" x="1760" y="149" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r0_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r0_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="AlertID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r1_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r1_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;LocationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r2_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r2_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AlertType" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r3_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r3_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Severity" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r4_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r4_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Title" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r5_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r5_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="Description" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r6_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r6_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="IssuedAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r7_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r7_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="ExpiresAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="214" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r8_k" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_WeatherAlerts_r8_n" parent="ent_WeatherAlerts" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="AlertStatus" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="240" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions" parent="1" style="swimlane;fontStyle=1;align=center;startSize=32;horizontal=1;collapsible=0;html=1;whiteSpace=wrap;fontSize=14;fillColor=#6A1B9A;strokeColor=#6A1B9A;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeWidth=1.5;rounded=0;container=1;" value="AlertSubscriptions" vertex="1">
-                    <mxGeometry height="214" width="240" x="1760" y="475" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r0_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#B26A00;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="PK" vertex="1">
-                    <mxGeometry height="26" width="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r0_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFF8E1;fontColor=#212121;fontStyle=1;" value="SubscriptionID" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="32" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r1_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r1_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;UserID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="58" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r2_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#1565C0;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="FK" vertex="1">
-                    <mxGeometry height="26" width="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r2_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#E3F2FD;fontColor=#212121;" value="&lt;u&gt;LocationID&lt;/u&gt;" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="84" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r3_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r3_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="MinimumSeverity" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="110" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r4_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r4_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="NotificationChannel" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="136" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r5_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r5_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="SubscribedAt" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="162" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r6_k" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;fontStyle=1;fontSize=11;align=center;spacingLeft=0;" value="" vertex="1">
-                    <mxGeometry height="26" width="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="ent_AlertSubscriptions_r6_n" parent="ent_AlertSubscriptions" style="rounded=0;html=1;whiteSpace=nowrap;strokeColor=#D0D0D0;strokeWidth=0.75;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;connectable=0;fillColor=#FFFFFF;fontColor=#212121;" value="IsActive" vertex="1">
-                    <mxGeometry height="26" width="196" x="44" y="188" as="geometry"/>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherStations_Locations" edge="1" parent="1" source="ent_WeatherStations" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2958;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.1333;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Locations" value="hosts (1:N)">
-                    <mxGeometry relative="1" x="-0.7344" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="1100" y="181"/>
-                            <mxPoint x="1100" y="481"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherStations_DataSources" edge="1" parent="1" source="ent_WeatherStations" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.4042;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.1495;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_DataSources" value="operates (1:N)">
-                    <mxGeometry relative="1" x="-0.8122" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="490" y="207"/>
-                            <mxPoint x="490" y="872"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherMeasurements_WeatherStations" edge="1" parent="1" source="ent_WeatherMeasurements" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2233;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.1604;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_WeatherStations" value="records (1:N)">
-                    <mxGeometry relative="1" x="-0.6763" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="430" y="181"/>
-                            <mxPoint x="430" y="148.5"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_DailyWeatherSummary_WeatherStations" edge="1" parent="1" source="ent_DailyWeatherSummary" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2432;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2146;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_WeatherStations" value="summarised (1:N)">
-                    <mxGeometry relative="1" x="-0.7868" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="460" y="559"/>
-                            <mxPoint x="460" y="161.5"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_ClimateNormals_Locations" edge="1" parent="1" source="ent_ClimateNormals" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2233;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.1875;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Locations" value="normals (1:N)">
-                    <mxGeometry relative="1" x="-0.6034" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="1070" y="481"/>
-                            <mxPoint x="1070" y="494"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_ClimateNormals_DataSources" edge="1" parent="1" source="ent_ClimateNormals" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.3050;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.2103;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_DataSources" value="publishes (1:N)">
-                    <mxGeometry relative="1" x="-0.7815" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="520" y="507"/>
-                            <mxPoint x="520" y="885"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherForecasts_Locations" edge="1" parent="1" source="ent_WeatherForecasts" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2432;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.2417;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Locations" value="receives (1:N)">
-                    <mxGeometry relative="1" x="-0.711" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="1130" y="859"/>
-                            <mxPoint x="1130" y="507"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherForecasts_DataSources" edge="1" parent="1" source="ent_WeatherForecasts" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.3322;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.2710;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_DataSources" value="issues (1:N)">
-                    <mxGeometry relative="1" x="-0.661" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="550" y="885"/>
-                            <mxPoint x="550" y="898"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_WeatherAlerts_Locations" edge="1" parent="1" source="ent_WeatherAlerts" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.2669;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.1604;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Locations" value="alerts (1:N)">
-                    <mxGeometry relative="1" x="-0.7295" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="1620" y="220"/>
-                            <mxPoint x="1620" y="487.5"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_AlertSubscriptions_Users" edge="1" parent="1" source="ent_AlertSubscriptions" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.3318;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.1875;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Users" value="makes (1:N)">
-                    <mxGeometry relative="1" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="2050" y="546"/>
-                            <mxPoint x="2050" y="794"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="edge_FK_AlertSubscriptions_Locations" edge="1" parent="1" source="ent_AlertSubscriptions" style="edgeStyle=none;rounded=0;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;fontSize=11;fontColor=#263238;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.4533;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.2146;entryDx=0;entryDy=0;entryPerimeter=0;" target="ent_Locations" value="monitored via (1:N)">
-                    <mxGeometry relative="1" x="-0.0933" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="1650" y="572"/>
-                            <mxPoint x="1650" y="500.5"/>
-                        </Array>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="legend_box" parent="1" style="rounded=0;html=1;fillColor=#FAFAFA;strokeColor=#B0BEC5;dashed=1;" value="" vertex="1">
-                    <mxGeometry height="118" width="1000" x="50" y="1130" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_title" parent="1" style="text;html=1;fontStyle=1;fontSize=13;align=left;verticalAlign=middle;" value="Note" vertex="1">
-                    <mxGeometry height="22" width="100" x="62" y="1136" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_keys" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="PK = primary key    FK = foreign key    UQ = unique column" vertex="1">
-                    <mxGeometry height="22" width="976" x="62" y="1160" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_sample" edge="1" parent="1" style="edgeStyle=none;html=1;startArrow=ERzeroToMany;endArrow=ERmandOne;startFill=0;endFill=0;startSize=8;endSize=8;strokeColor=#455A64;strokeWidth=1.5;" value="">
-                    <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="74" y="1200" as="sourcePoint"/>
-                        <mxPoint x="174" y="1200" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="legend_sample_txt" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="Crow&#39;s foot:  child end = zero or many (FK side)   |   parent end = exactly one (PK side).  Every FK column is NOT NULL, so each child row has exactly one parent." vertex="1">
-                    <mxGeometry height="24" width="848" x="190" y="1188" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_sw_reference" parent="1" style="rounded=0;html=1;fillColor=#1565C0;strokeColor=#1565C0;" value="" vertex="1">
-                    <mxGeometry height="16" width="16" x="62" y="1222" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_dom_reference" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="Reference data" vertex="1">
-                    <mxGeometry height="22" width="150" x="84" y="1219" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_sw_observation" parent="1" style="rounded=0;html=1;fillColor=#2E7D32;strokeColor=#2E7D32;" value="" vertex="1">
-                    <mxGeometry height="16" width="16" x="262" y="1222" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_dom_observation" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="Observations" vertex="1">
-                    <mxGeometry height="22" width="150" x="284" y="1219" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_sw_climate" parent="1" style="rounded=0;html=1;fillColor=#E65100;strokeColor=#E65100;" value="" vertex="1">
-                    <mxGeometry height="16" width="16" x="462" y="1222" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_dom_climate" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="Climate &amp; forecasts" vertex="1">
-                    <mxGeometry height="22" width="150" x="484" y="1219" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_sw_alerting" parent="1" style="rounded=0;html=1;fillColor=#6A1B9A;strokeColor=#6A1B9A;" value="" vertex="1">
-                    <mxGeometry height="16" width="16" x="662" y="1222" as="geometry"/>
-                </mxCell>
-                <mxCell id="legend_dom_alerting" parent="1" style="text;html=1;fontSize=12;align=left;verticalAlign=middle;fontColor=#37474F;" value="Alerting &amp; users" vertex="1">
-                    <mxGeometry height="22" width="150" x="684" y="1219" as="geometry"/>
-                </mxCell>
-                <mxCell id="er_note" parent="1" style="rounded=1;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=12;fillColor=#FFFDE7;strokeColor=#F9A825;fontColor=#37474F;" value="&lt;b&gt;Many-to-many relationship (resolved):&lt;/b&gt; Users ↔ Locations is M:N. It is implemented by the associative entity &lt;b&gt;AlertSubscriptions&lt;/b&gt;, which holds one row per (user, location, channel) and carries the relationship attributes MinimumSeverity, NotificationChannel, SubscribedAt and IsActive.&lt;br&gt;&lt;b&gt;Optionality:&lt;/b&gt; every foreign key is NOT NULL, so participation of the child entity is mandatory; parents may have zero children (e.g. a new Location with no station yet)." vertex="1">
-                    <mxGeometry height="92" width="1000" x="50" y="1265" as="geometry"/>
-                </mxCell>
-            </root>
-        </mxGraphModel>
-    </diagram>
+<mxfile host="app.diagrams.net" agent="Weather-Intelligence-System generator" version="24.0.0">
+  <diagram id="er_chen" name="ER Diagram (Chen)">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3664" pageHeight="2599" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Entity-Relationship Diagram (Chen notation)" style="text;html=1;fontSize=26;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="60" y="-235" width="1500" height="40" as="geometry"/></mxCell>
+        <mxCell id="subtitle" value="Weather Intelligence &amp; Climate Analytics System  |  WeatherIntelligenceDB  |  9 entities (2 weak), 10 relationships (1 M:N)" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;fontColor=#546E7A;" vertex="1" parent="1"><mxGeometry x="60" y="-190" width="2400" height="26" as="geometry"/></mxCell>
+        <mxCell id="ent_DataSources" value="DATA_SOURCE" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#DCE9F7;strokeColor=#1565C0;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="195.0" y="1221.0" width="170.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_Locations" value="LOCATION" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#DCE9F7;strokeColor=#1565C0;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="2265.0" y="1221.0" width="170.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_WeatherStations" value="WEATHER_STATION" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#DDEEDD;strokeColor=#2E7D32;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1205.0" y="571.0" width="190.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_ClimateNormals" value="CLIMATE_NORMAL" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#FBE3D2;strokeColor=#E65100;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1210.0" y="1221.0" width="180.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_WeatherForecasts" value="WEATHER_FORECAST" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#FBE3D2;strokeColor=#E65100;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1200.0" y="1871.0" width="200.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_WeatherMeasurements" value="WEATHER_MEASUREMENT" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#DDEEDD;strokeColor=#2E7D32;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="585.0" y="31.0" width="230.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_DailyWeatherSummary" value="DAILY_WEATHER_SUMMARY" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#DDEEDD;strokeColor=#2E7D32;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1825.0" y="31.0" width="250.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_WeatherAlerts" value="WEATHER_ALERT" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#E9D8F2;strokeColor=#6A1B9A;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="3165.0" y="571.0" width="170.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="ent_Users" value="USER" style="whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;fillColor=#E9D8F2;strokeColor=#6A1B9A;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="3165.0" y="1921.0" width="170.0" height="58.0" as="geometry"/></mxCell>
+        <mxCell id="rel_HOSTS" value="HOSTS" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="1730.0" y="871.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_OPERATES" value="OPERATES" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="695.0" y="871.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_RECORDS" value="RECORDS" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="905.0" y="276.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_SUMMARISES" value="SUMMARISES" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="1530.0" y="276.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_HAS_NORMALS" value="HAS_NORMALS" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="1729.0" y="1196.0" width="192.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_PUBLISHES" value="PUBLISHES" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="695.0" y="1196.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_RECEIVES" value="RECEIVES" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="1730.0" y="1521.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_ISSUES" value="ISSUES" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="695.0" y="1521.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_HAS_ALERTS" value="HAS_ALERTS" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="2705.0" y="871.0" width="190.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="rel_SUBSCRIBES_TO" value="SUBSCRIBES_TO" style="rhombus;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#EEEEEE;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="2742.0" y="1596.0" width="216.0" height="108.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_NormalID" value="NormalID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="1252.0" y="1313.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_MonthNumber" value="MonthNumber" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1160.3" y="1156.4" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_PeriodStartYear" value="PeriodStartYear" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1280.3" y="1146.0" width="133.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_PeriodEndYear" value="PeriodEndYear" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1429.6" y="1130.6" width="119.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_AvgTempC" value="AvgTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1451.0" y="1315.6" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_AvgMaxTempC" value="AvgMaxTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1331.1" y="1371.8" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_AvgMinTempC" value="AvgMinTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1163.9" y="1371.8" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_AvgRainfallMm" value="AvgRainfallMm" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1173.6" y="1076.7" width="119.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_ClimateNormals_AvgHumidityPct" value="AvgHumidityPct" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="965.7" y="1347.8" width="126.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_MeasuredAt" value='&lt;span style="border-bottom: 1px dashed #000000"&gt;MeasuredAt&lt;/span&gt;' style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="570.3" y="-35.2" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_TemperatureC" value="TemperatureC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="446.0" y="-5.1" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_HumidityPct" value="HumidityPct" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="447.6" y="58.0" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_PressureHPa" value="PressureHPa" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="567.1" y="109.4" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_WindSpeedKmh" value="WindSpeedKmh" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="842.0" y="79.1" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_WindDirectionDeg" value="WindDirectionDeg" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="845.5" y="14.4" width="140.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_RainfallMm" value="RainfallMm" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="730.7" y="-35.2" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_VisibilityKm" value="VisibilityKm" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="845.8" y="-52.8" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherMeasurements_UVIndex" value="UVIndex" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="710.5" y="-115.4" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_ForecastID" value="ForecastID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="1250.5" y="1963.0" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_IssuedAt" value="IssuedAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1426.7" y="1923.8" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_ForecastDate" value="ForecastDate" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1433.5" y="1867.1" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_PredictedMinTempC" value="PredictedMinTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1235.5" y="1791.2" width="147.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_PredictedMaxTempC" value="PredictedMaxTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1023.0" y="1855.6" width="147.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_PrecipProbabilityPct" value="PrecipProbabilityPct" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="936.6" y="1921.2" width="168.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_PredictedRainfallMm" value="PredictedRainfallMm" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1040.0" y="1980.6" width="161.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherForecasts_WeatherCondition" value="WeatherCondition" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1322.3" y="2019.1" width="140.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_SummaryDate" value='&lt;span style="border-bottom: 1px dashed #000000"&gt;SummaryDate&lt;/span&gt;' style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1984.7" y="-33.6" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_MinTempC" value="MinTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="2104.1" y="-6.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_MaxTempC" value="MaxTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="2107.7" y="58.6" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_AvgTempC" value="AvgTempC" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="1988.7" y="107.2" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_TotalRainfallMm" value="TotalRainfallMm" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="1668.6" y="82.7" width="133.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_AvgHumidityPct" value="AvgHumidityPct" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="1665.7" y="25.4" width="126.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_MaxWindSpeedKmh" value="MaxWindSpeedKmh" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="1795.1" y="-34.5" width="133.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DailyWeatherSummary_MeasurementCount" value="MeasurementCount" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;dashed=1;" vertex="1" parent="1"><mxGeometry x="1638.3" y="-41.5" width="140.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_AlertID" value="AlertID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="3288.7" y="506.8" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_AlertType" value="AlertType" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3368.7" y="568.3" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_Severity" value="Severity" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3359.1" y="628.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_Title" value="Title" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3248.5" y="657.6" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_Description" value="Description" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3029.5" y="603.6" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_IssuedAt" value="IssuedAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3039.9" y="542.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_ExpiresAt" value="ExpiresAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3150.4" y="497.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherAlerts_AlertStatus" value="AlertStatus" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3032.9" y="470.1" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_UserID" value="UserID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="3288.7" y="1997.2" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_FullName" value="FullName" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3368.7" y="1935.7" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_Email" value="Email" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3359.1" y="1876.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_PasswordHash" value="PasswordHash" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3235.7" y="1845.2" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_UserRole" value="UserRole" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3039.9" y="1892.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_PhoneNumber" value="PhoneNumber" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3029.5" y="1953.6" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_IsActive" value="IsActive" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3145.2" y="2005.2" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Users_CreatedAt" value="CreatedAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="3038.3" y="2033.3" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_SourceID" value="SourceID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="65.0" y="1227.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_SourceName" value="SourceName" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="143.6" y="1297.3" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_SourceType" value="SourceType" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="253.2" y="1311.7" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_WebsiteUrl" value="WebsiteUrl" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="143.6" y="1156.7" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_ReliabilityRating" value="ReliabilityRating" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="-16.3" y="1141.5" width="147.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_IsActive" value="IsActive" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="254.7" y="1142.3" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_DataSources_CreatedAt" value="CreatedAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="190.2" y="1070.9" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_LocationID" value="LocationID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="2296.0" y="1141.1" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_City" value="City" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2466.2" y="1201.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_Region" value="Region" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2464.1" y="1261.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_Country" value="Country" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2315.5" y="1312.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_Coordinates" value="Coordinates" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2239.0" y="1379.5" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_Latitude" value="Latitude" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2135.7" y="1452.2" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_Longitude" value="Longitude" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2274.9" y="1505.6" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_ElevationM" value="ElevationM" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2384.1" y="1082.3" width="99.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_Locations_TimeZone" value="TimeZone" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2616.5" y="1210.5" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_StationID" value="StationID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="1252.0" y="663.0" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_StationCode" value="StationCode" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1067.6" y="595.9" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_StationName" value="StationName" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1072.0" y="539.7" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_StationType" value="StationType" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1243.0" y="491.1" width="105.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_InstalledDate" value="InstalledDate" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1417.2" y="529.6" width="119.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_WeatherStations_StationStatus" value="StationStatus" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="1428.4" y="586.8" width="119.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_SUBSCRIBES_TO_MinimumSeverity" value="MinimumSeverity" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2734.6" y="1723.0" width="133.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_SUBSCRIBES_TO_NotificationChannel" value="NotificationChannel" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2558.6" y="1638.1" width="161.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_SUBSCRIBES_TO_SubscribedAt" value="SubscribedAt" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2766.3" y="1523.7" width="112.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="att_SUBSCRIBES_TO_IsActive" value="IsActive" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="2981.4" y="1617.6" width="96.0" height="46.0" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Locations_rel_HOSTS" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Locations" target="rel_HOSTS"><mxGeometry x="-0.8664" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherStations_rel_HOSTS" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherStations" target="rel_HOSTS"><mxGeometry x="-0.8664" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_DataSources_rel_OPERATES" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_DataSources" target="rel_OPERATES"><mxGeometry x="-0.8634" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherStations_rel_OPERATES" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherStations" target="rel_OPERATES"><mxGeometry x="-0.8634" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherStations_rel_RECORDS" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_WeatherStations" target="rel_RECORDS"><mxGeometry x="-0.7812" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherMeasurements_rel_RECORDS" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherMeasurements" target="rel_RECORDS"><mxGeometry x="-0.7812" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherStations_rel_SUMMARISES" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_WeatherStations" target="rel_SUMMARISES"><mxGeometry x="-0.7920" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_DailyWeatherSummary_rel_SUMMARISES" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="rel_SUMMARISES"><mxGeometry x="-0.7920" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Locations_rel_HAS_NORMALS" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Locations" target="rel_HAS_NORMALS"><mxGeometry x="-0.8023" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_ClimateNormals_rel_HAS_NORMALS" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_ClimateNormals" target="rel_HAS_NORMALS"><mxGeometry x="-0.7994" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_DataSources_rel_PUBLISHES" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_DataSources" target="rel_PUBLISHES"><mxGeometry x="-0.7939" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_ClimateNormals_rel_PUBLISHES" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_ClimateNormals" target="rel_PUBLISHES"><mxGeometry x="-0.7908" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Locations_rel_RECEIVES" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Locations" target="rel_RECEIVES"><mxGeometry x="-0.8664" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherForecasts_rel_RECEIVES" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherForecasts" target="rel_RECEIVES"><mxGeometry x="-0.8664" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_DataSources_rel_ISSUES" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_DataSources" target="rel_ISSUES"><mxGeometry x="-0.8634" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherForecasts_rel_ISSUES" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherForecasts" target="rel_ISSUES"><mxGeometry x="-0.8634" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Locations_rel_HAS_ALERTS" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Locations" target="rel_HAS_ALERTS"><mxGeometry x="-0.8502" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_WeatherAlerts_rel_HAS_ALERTS" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;shape=link;" edge="1" parent="1" source="ent_WeatherAlerts" target="rel_HAS_ALERTS"><mxGeometry x="-0.8502" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Users_rel_SUBSCRIBES_TO" value="M" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Users" target="rel_SUBSCRIBES_TO"><mxGeometry x="-0.8290" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_ent_Locations_rel_SUBSCRIBES_TO" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ent_Locations" target="rel_SUBSCRIBES_TO"><mxGeometry x="-0.8742" y="-14" relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_NormalID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_NormalID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_MonthNumber" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_MonthNumber"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_PeriodStartYear" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_PeriodStartYear"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_PeriodEndYear" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_PeriodEndYear"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_AvgTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_AvgTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_AvgMaxTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_AvgMaxTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_AvgMinTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_AvgMinTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_AvgRainfallMm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_AvgRainfallMm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_ClimateNormals_AvgHumidityPct" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_ClimateNormals" target="att_ClimateNormals_AvgHumidityPct"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_MeasuredAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_MeasuredAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_TemperatureC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_TemperatureC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_HumidityPct" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_HumidityPct"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_PressureHPa" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_PressureHPa"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_WindSpeedKmh" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_WindSpeedKmh"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_WindDirectionDeg" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_WindDirectionDeg"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_RainfallMm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_RainfallMm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_VisibilityKm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_VisibilityKm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherMeasurements_UVIndex" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherMeasurements" target="att_WeatherMeasurements_UVIndex"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_ForecastID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_ForecastID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_IssuedAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_IssuedAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_ForecastDate" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_ForecastDate"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_PredictedMinTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_PredictedMinTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_PredictedMaxTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_PredictedMaxTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_PrecipProbabilityPct" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_PrecipProbabilityPct"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_PredictedRainfallMm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_PredictedRainfallMm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherForecasts_WeatherCondition" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherForecasts" target="att_WeatherForecasts_WeatherCondition"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_SummaryDate" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_SummaryDate"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_MinTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_MinTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_MaxTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_MaxTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_AvgTempC" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_AvgTempC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_TotalRainfallMm" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_TotalRainfallMm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_AvgHumidityPct" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_AvgHumidityPct"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_MaxWindSpeedKmh" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_MaxWindSpeedKmh"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DailyWeatherSummary_MeasurementCount" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;dashed=1;" edge="1" parent="1" source="ent_DailyWeatherSummary" target="att_DailyWeatherSummary_MeasurementCount"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_AlertID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_AlertID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_AlertType" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_AlertType"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_Severity" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_Severity"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_Title" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_Title"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_Description" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_Description"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_IssuedAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_IssuedAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_ExpiresAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_ExpiresAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherAlerts_AlertStatus" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherAlerts" target="att_WeatherAlerts_AlertStatus"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_UserID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_UserID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_FullName" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_FullName"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_Email" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_Email"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_PasswordHash" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_PasswordHash"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_UserRole" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_UserRole"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_PhoneNumber" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_PhoneNumber"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_IsActive" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_IsActive"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Users_CreatedAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Users" target="att_Users_CreatedAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_SourceID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_SourceID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_SourceName" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_SourceName"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_SourceType" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_SourceType"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_WebsiteUrl" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_WebsiteUrl"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_ReliabilityRating" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_ReliabilityRating"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_IsActive" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_IsActive"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_DataSources_CreatedAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_DataSources" target="att_DataSources_CreatedAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_LocationID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_LocationID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_City" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_City"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_Region" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_Region"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_Country" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_Country"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_Coordinates" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_Coordinates"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_Latitude" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="att_Locations_Coordinates" target="att_Locations_Latitude"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_Longitude" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="att_Locations_Coordinates" target="att_Locations_Longitude"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_ElevationM" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_ElevationM"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_Locations_TimeZone" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_Locations" target="att_Locations_TimeZone"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_StationID" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_StationID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_StationCode" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_StationCode"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_StationName" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_StationName"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_StationType" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_StationType"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_InstalledDate" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_InstalledDate"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_WeatherStations_StationStatus" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="ent_WeatherStations" target="att_WeatherStations_StationStatus"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_SUBSCRIBES_TO_MinimumSeverity" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="rel_SUBSCRIBES_TO" target="att_SUBSCRIBES_TO_MinimumSeverity"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_SUBSCRIBES_TO_NotificationChannel" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="rel_SUBSCRIBES_TO" target="att_SUBSCRIBES_TO_NotificationChannel"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_SUBSCRIBES_TO_SubscribedAt" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="rel_SUBSCRIBES_TO" target="att_SUBSCRIBES_TO_SubscribedAt"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="aedge_att_SUBSCRIBES_TO_IsActive" value="" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1" source="rel_SUBSCRIBES_TO" target="att_SUBSCRIBES_TO_IsActive"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="lg_box" value="" style="rounded=0;html=1;fillColor=#FAFAFA;strokeColor=#B0BEC5;dashed=1;" vertex="1" parent="1"><mxGeometry x="60" y="2159" width="2300" height="300" as="geometry"/></mxCell>
+        <mxCell id="lg_title" value="Legend" style="text;html=1;fontStyle=1;fontSize=16;align=left;" vertex="1" parent="1"><mxGeometry x="75" y="2167" width="120" height="26" as="geometry"/></mxCell>
+        <mxCell id="lg_s0" value="" style="whiteSpace=wrap;html=1;fillColor=#DDEEDD;strokeColor=#2E7D32;strokeWidth=2;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="90" y="2209" width="150" height="56" as="geometry"/></mxCell>
+        <mxCell id="lg_t0" value="Entity" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="80" y="2269" width="170" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_s1" value="" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;fillColor=#DDEEDD;strokeColor=#2E7D32;strokeWidth=2;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="310" y="2209" width="150" height="56" as="geometry"/></mxCell>
+        <mxCell id="lg_t1" value="Weak entity" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="300" y="2269" width="170" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_s2" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#EEEEEE;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="530" y="2209" width="150" height="80" as="geometry"/></mxCell>
+        <mxCell id="lg_t2" value="Relationship" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="520" y="2293" width="170" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_s3" value="" style="shape=rhombus;double=1;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;fillColor=#EEEEEE;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="750" y="2209" width="150" height="80" as="geometry"/></mxCell>
+        <mxCell id="lg_t3" value="Identifying relationship" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="740" y="2293" width="170" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_a0" value="Attribute" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="90" y="2319" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="lg_at0" value="Attribute" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="50" y="2371" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_a1" value="Key" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="310" y="2319" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="lg_at1" value="Key attribute" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="270" y="2371" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_a2" value='&lt;span style="border-bottom: 1px dashed #000000"&gt;Partial&lt;/span&gt;' style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="530" y="2319" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="lg_at2" value="Partial key (weak entity)" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="490" y="2371" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_a3" value="Derived" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1"><mxGeometry x="750" y="2319" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="lg_at3" value="Derived attribute" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="710" y="2371" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_a4" value="Composite" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="970" y="2319" width="120" height="50" as="geometry"/></mxCell>
+        <mxCell id="lg_at4" value="Composite attribute" style="text;html=1;fontSize=12;align=center;" vertex="1" parent="1"><mxGeometry x="930" y="2371" width="200" height="22" as="geometry"/></mxCell>
+        <mxCell id="lg_e1" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1260" y="2229" as="sourcePoint"/><mxPoint x="1380" y="2229" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="lg_et1" value="Partial participation (single line)" style="text;html=1;fontSize=12;align=left;" vertex="1" parent="1"><mxGeometry x="1400" y="2217" width="360" height="24" as="geometry"/></mxCell>
+        <mxCell id="lg_e2" value="" style="shape=link;endArrow=none;html=1;strokeColor=#000000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1260" y="2279" as="sourcePoint"/><mxPoint x="1380" y="2279" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="lg_et2" value="Total participation (double line): child entity must have a parent" style="text;html=1;fontSize=12;align=left;" vertex="1" parent="1"><mxGeometry x="1400" y="2267" width="900" height="24" as="geometry"/></mxCell>
+        <mxCell id="lg_card" value="1 / N / M = cardinality ratio (1 on the parent side, N on the child side)." style="text;html=1;fontSize=12;align=left;" vertex="1" parent="1"><mxGeometry x="1260" y="2309" width="1050" height="24" as="geometry"/></mxCell>
+        <mxCell id="lg_note" value="Foreign-key columns are not drawn as attributes; they are the relationships. Surrogate IDs of weak entities and of SUBSCRIBES_TO are added in the relational mapping (MeasurementID, SummaryID, SubscriptionID). SUBSCRIBES_TO (M:N) becomes the table AlertSubscriptions." style="text;html=1;whiteSpace=wrap;fontSize=12;align=left;verticalAlign=top;fontColor=#37474F;" vertex="1" parent="1"><mxGeometry x="1260" y="2344" width="1050" height="90" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
 </mxfile>
