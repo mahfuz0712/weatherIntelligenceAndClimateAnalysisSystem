@@ -1,14 +1,4 @@
-/* =====================================================================
-   File   : run_query_scripts.sql
-   Purpose: Execute the 45 query scripts (05-07) and the view/procedure/trigger/
-            index scripts in one go and stop at the first error. If this script
-            finishes without an error, every statement in those files compiled
-            and ran on the current database.
-   Needs  : SQLCMD mode. In SSMS: Query menu -> SQLCMD Mode. Open this file from
-            the tests folder, or edit the :setvar line below to the full path of
-            the database folder.
-   Status : written but NOT yet executed against SQL Server.
-   ===================================================================== */
+
 :on error exit
 :setvar DbPath "..\database"
 

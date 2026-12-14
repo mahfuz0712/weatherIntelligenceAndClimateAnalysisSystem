@@ -1,16 +1,4 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : validation_tests.sql
-   Purpose: Automated checks of structure, data, constraints, views,
-            stored procedures and triggers. Prints one row per test with
-            PASS/FAIL, then a summary.
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : after scripts 01-11 have been executed successfully.
-   Safe   : every test that changes data runs inside a transaction that is
-            rolled back, so the dummy data is left unchanged.
-   Status : written but NOT yet executed against SQL Server. The author of
-            this file could not run SQL Server; no test result is claimed.
-   ===================================================================== */
+
 USE WeatherIntelligenceDB;
 GO
 SET NOCOUNT ON;

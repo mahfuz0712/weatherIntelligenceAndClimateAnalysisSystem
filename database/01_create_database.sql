@@ -1,12 +1,4 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : 01_create_database.sql
-   Purpose: Create the WeatherIntelligenceDB database (drops and recreates it if it exists).
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : SSMS or sqlcmd, in numeric order (01 -> 11)
-   Status : statically checked only; not yet executed against SQL Server
-   WARNING: this script DROPS an existing WeatherIntelligenceDB and all its data.
-   ===================================================================== */
+
 USE master;
 GO
 

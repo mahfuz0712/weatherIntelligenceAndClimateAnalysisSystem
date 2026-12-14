@@ -1,20 +1,4 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : 04_insert_dummy_data.sql
-   Purpose: Insert 10-15 realistic dummy rows into every table, in foreign-key dependency order.
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : SSMS or sqlcmd, in numeric order (01 -> 11)
-   Status : statically checked only; not yet executed against SQL Server
-   ===================================================================== */
 
-/*  NOTES
-    - Values are illustrative dummy data. Organisation and city names are real for realism;
-      ratings, readings, normals, forecasts, alerts and users are NOT official data.
-    - Surrogate keys are IDENTITY values 1..n, so this script must run on EMPTY tables
-      (a fresh database from scripts 01-03). The guard below stops it otherwise.
-    - DailyWeatherSummary rows are a sample: MeasurementCount is the number of readings at the
-      source for that day, not the number of rows in WeatherMeasurements.
-*/
 USE WeatherIntelligenceDB;
 GO
 SET NOCOUNT ON;
