@@ -25,4 +25,4 @@ Start from one flat table. First normal form removes repeating groups. Second no
 The rules are in the database, not in an application: primary keys, UNIQUE (one reading per station and timestamp), CHECK (temperature range, humidity 0 to 100, expiry after issue), foreign keys with NO ACTION so history is not erased, one CASCADE for subscriptions of a deleted user, and defaults.
 
 ## Slide 9: Status and next steps
-Phases one to three are complete. The SQL scripts, 45 queries, views, procedures, triggers, indexes and validation tests are written; the next step is to run them on SQL Server and show the real results on 15 December. Thank you. Questions are welcome.
+Phases one to three are complete. The SQL scripts, 45 queries, views, procedures, triggers, indexes and validation tests are written;  Thank you. 

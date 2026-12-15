@@ -1,20 +1,8 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : 09_stored_procedures.sql
-   Purpose: Five stored procedures: history lookup, daily-summary rebuild,
-            alert issuing, user subscription and alert expiry.
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : after 01-04
-   Status : statically checked only; not yet executed against SQL Server
-   Error numbers used with THROW: 50010-50049 (user-defined range).
-   ===================================================================== */
+
 USE WeatherIntelligenceDB;
 GO
 
-/* ---------------------------------------------------------------------
-   usp_GetStationWeatherHistory
-   Purpose : return a station's readings between two dates (inclusive).
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER PROCEDURE dbo.usp_GetStationWeatherHistory
     @StationID INT,
     @StartDate DATE,
@@ -39,15 +27,7 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   usp_RebuildDailySummary
-   Purpose : (re)compute one station-day of DailyWeatherSummary from the raw
-             measurements. This is the single supported way to keep the
-             derived summary table consistent with WeatherMeasurements.
-   Notes   : MERGE updates an existing summary or inserts a new one, in one
-             atomic statement. MeasurementCount becomes the number of raw
-             readings found for that day.
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER PROCEDURE dbo.usp_RebuildDailySummary
     @StationID   INT,
     @SummaryDate DATE
@@ -99,13 +79,7 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   usp_IssueAlert
-   Purpose : create a new active alert that starts now and lasts the given
-             number of hours; returns the new AlertID in @AlertID.
-   Notes   : AlertType and Severity values are validated by the CHECK
-             constraints of WeatherAlerts.
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER PROCEDURE dbo.usp_IssueAlert
     @LocationID    INT,
     @AlertType     NVARCHAR(30),
@@ -132,12 +106,6 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   usp_SubscribeUser
-   Purpose : subscribe a user to alerts for a location.
-   Notes   : the unique key (UserID, LocationID, NotificationChannel) rejects
-             duplicates; that engine error is translated to a clear message.
-   --------------------------------------------------------------------- */
 CREATE OR ALTER PROCEDURE dbo.usp_SubscribeUser
     @UserID              INT,
     @LocationID          INT,
@@ -172,11 +140,7 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   usp_ExpireAlerts
-   Purpose : mark Active alerts whose expiry time has passed as Expired.
-   Returns : the number of alerts changed.
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER PROCEDURE dbo.usp_ExpireAlerts
 AS
 BEGIN
@@ -191,11 +155,7 @@ BEGIN
 END
 GO
 
-/* =====================================================================
-   Execution examples
-   Examples that change data run inside a transaction that is rolled back,
-   so the dummy data stays unchanged.
-   ===================================================================== */
+
 
 -- 1) Read-only: readings of station 1 (Dhaka Agargaon) on 14 and 15 July 2026
 EXEC dbo.usp_GetStationWeatherHistory @StationID = 1, @StartDate = '2026-07-14', @EndDate = '2026-07-15';

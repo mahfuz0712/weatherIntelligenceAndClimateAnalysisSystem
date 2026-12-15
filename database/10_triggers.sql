@@ -1,24 +1,8 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : 10_triggers.sql
-   Purpose: Three AFTER triggers that enforce business rules which CHECK
-            and FOREIGN KEY constraints cannot express (rules that look at
-            other tables or at old versus new values).
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : after 01-04
-   Status : statically checked only; not yet executed against SQL Server
-   Pattern: on violation the trigger rolls back the statement's transaction
-            and raises an error with THROW (error numbers 50101-50103).
-   ===================================================================== */
+
 USE WeatherIntelligenceDB;
 GO
 
-/* ---------------------------------------------------------------------
-   Trigger 1: trg_WeatherMeasurements_ValidateStation  (AFTER INSERT)
-   Rule     : a measurement may not be stored for a Decommissioned station
-              or dated before the station's InstalledDate.
-   Why      : a CHECK constraint cannot read another table (WeatherStations).
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER TRIGGER dbo.trg_WeatherMeasurements_ValidateStation
 ON dbo.WeatherMeasurements
 AFTER INSERT
@@ -38,10 +22,7 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   Trigger 2: trg_AlertSubscriptions_ActiveUserOnly  (AFTER INSERT)
-   Rule     : only active users (Users.IsActive = 1) can create subscriptions.
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER TRIGGER dbo.trg_AlertSubscriptions_ActiveUserOnly
 ON dbo.AlertSubscriptions
 AFTER INSERT
@@ -60,12 +41,7 @@ BEGIN
 END
 GO
 
-/* ---------------------------------------------------------------------
-   Trigger 3: trg_WeatherAlerts_NoReactivation  (AFTER UPDATE)
-   Rule     : an alert that is Expired or Cancelled cannot become Active again.
-              Issue a new alert instead (usp_IssueAlert).
-   Why      : needs both the old (deleted) and the new (inserted) row values.
-   --------------------------------------------------------------------- */
+
 CREATE OR ALTER TRIGGER dbo.trg_WeatherAlerts_NoReactivation
 ON dbo.WeatherAlerts
 AFTER UPDATE
@@ -86,13 +62,7 @@ BEGIN
 END
 GO
 
-/* =====================================================================
-   Execution examples
-   Rejected statements are wrapped in TRY/CATCH so the script continues.
-   The valid example runs in a transaction that is rolled back.
-   ===================================================================== */
 
--- 1a) Rejected: station 7 (KHL-001) is Decommissioned
 BEGIN TRY
     INSERT INTO dbo.WeatherMeasurements (StationID, MeasuredAt, TemperatureC, HumidityPct, PressureHPa, WindSpeedKmh)
     VALUES (7, '2026-07-14 12:00:00', 31.00, 80.00, 1005.00, 10.00);

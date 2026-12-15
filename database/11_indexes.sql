@@ -1,30 +1,8 @@
-/* =====================================================================
-   Weather Intelligence & Climate Analytics System
-   File   : 11_indexes.sql
-   Purpose: Nonclustered indexes that support the foreign-key joins and the
-            filters used in 05-07 and the views/procedures.
-   Target : Microsoft SQL Server 2016 SP1 or later (T-SQL)
-   Run    : after 01-04
-   Status : statically checked only; not yet executed against SQL Server
-   ===================================================================== */
+
 USE WeatherIntelligenceDB;
 GO
 
-/* ---------------------------------------------------------------------
-   What already has an index (no extra index needed)
-   - Every PRIMARY KEY and UNIQUE constraint creates an index automatically.
-   - Because the leading column of these unique keys is the foreign key,
-     joins on the following columns are already supported:
-       WeatherMeasurements.StationID      <- UQ (StationID, MeasuredAt)
-       DailyWeatherSummary.StationID      <- UQ (StationID, SummaryDate)
-       ClimateNormals.LocationID          <- UQ (LocationID, MonthNumber, ...)
-       WeatherForecasts.LocationID        <- UQ (LocationID, SourceID, ...)
-       AlertSubscriptions.UserID          <- UQ (UserID, LocationID, ...)
-   - SQL Server does NOT index foreign-key columns automatically, so the
-     remaining foreign keys get an index below.
-   No performance figures are claimed; compare execution plans in SSMS
-   (Include Actual Execution Plan) to see the effect on your data.
-   --------------------------------------------------------------------- */
+
 
 -- Foreign-key support ---------------------------------------------------
 IF NOT EXISTS (SELECT 1 FROM sys.indexes WHERE name = N'IX_WeatherStations_LocationID' AND object_id = OBJECT_ID(N'dbo.WeatherStations'))
